@@ -1,0 +1,12 @@
+{
+  "name": "cigar",
+  "version": "0.1.0",
+  "description": "3D modelling Electron app for cigar boxes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^29.0.0"
+  }
+}
